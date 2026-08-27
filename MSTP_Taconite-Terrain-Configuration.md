@@ -2,7 +2,7 @@
 
 ### Info
 MSTP_Taconite is a work in progress.
-While it is fully functional today, it is constantly being updated, expanded and enhanced with new details.
+While it is fully functional and playable today, it is constantly being updated, expanded and enhanced with new details.
 
 ### Mods
 No additional mods are required.
