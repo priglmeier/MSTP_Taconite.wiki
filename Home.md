@@ -10,4 +10,4 @@ This terrain is based on the Mesabi Range: The largest and most famous deposit, 
 
 Iron ore mining began in the late 1800s, transforming the local economy. European immigrants settled the towns, bringing rich cultural traditions. The region supplied crucial raw materials for American steel and the World War II war effort. When high-grade direct-shipping ore was depleted, the industry successfully transitioned to processing taconite pellets.
 
-<img width="2438" height="1284" alt="MSTP_Taconite_HighwayAndMineLakes2" src="https://github.com/user-attachments/assets/661f5da3-dfba-45c0-8af5-1c23be482565" />
+<img width="1152" height="648" alt="MSTP_Taconite_TowerandMineLake_08282026" src="https://github.com/user-attachments/assets/1d3455f0-a88a-4045-8b81-18c0c69aa004" />
